@@ -1,5 +1,8 @@
-## Repositorio de GitHub
+## Repositorio de código
 https://github.com/dbrignardello/farmaciaya.git
+
+## Repositorio de wiki
+https://github.com/dbrignardello/farmaciaya.wiki.git
 
 ## Boards de Trello
 * [Backlog](https://trello.com/b/vrjn37DH/backlog) 
