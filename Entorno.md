@@ -2,7 +2,8 @@ Detalles técnicos del proyecto:
 
 * **Lenguajes de programación**: Java (JRE 1.8), javascript
 * **Lenguaje de marcado**: XHTML
-* **Framework**: JavaServer Faces (JSF)
+* **Framework de desarrollo**: JavaServer Faces (JSF)
+* **Framework de test**: JUnit 4
 * **Base de datos**: MySQL 5.6 Community
 * **ORM**: Hibernate
 * **Servidor de aplicación**: Tomcat 7
