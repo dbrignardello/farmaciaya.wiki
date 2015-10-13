@@ -57,6 +57,18 @@ http://howtodoinjava.com/2013/07/22/how-to-generate-secure-password-hash-md5-sha
 ###### Comentarios
 Simple y útil guía para implementar el hasheo de contraseñas en Java.
 ***
+#### _Mandar un email desde JAVA con GMAIL_
+###### Link
+https://www.youtube.com/watch?v=FxwO_lFzVLw
+###### Comentarios
+[]
+***
+#### _Enviando correos electrónicos desde Java_
+###### Link
+http://www.mundosica.com/blog/2015/enviando-correos-electronicos-desde-java-haciendo-clase-gmail-con-conexion-smpt-con-ssl/
+###### Comentarios
+[]
+***
 
 > ## Scrum
 
