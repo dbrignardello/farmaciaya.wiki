@@ -11,7 +11,7 @@ Excelente juego y tutorial para aprender visualmente sobre las funcionalidades g
 http://rogerdudler.github.io/git-guide/
 #### Comentarios
 Muy buen primer pantallazo introductorio de git. No profundiza.
-
+***
 
 > # JSF
 
@@ -38,7 +38,7 @@ http://www.primefaces.org/showcase/ui/overlay/dialog/loginDemo.xhtml
 http://www.mkyong.com/jsf2/primefaces/primefaces-jsf-email-validator-example/
 #### Comentarios
 []
-
+***
 
 > # JUnit
 
@@ -47,7 +47,7 @@ http://www.mkyong.com/jsf2/primefaces/primefaces-jsf-email-validator-example/
 http://www.source4code.info/2014/11/mockito-unit-testing-facescontext-powermock-junit.html
 #### Comentarios
 Fue necesario seguir esta guía para poder hacer test unitario de funciones que utilicen componentes del ciclo de vida de JSF.
-
+***
 
 > # Java
 
@@ -56,7 +56,7 @@ Fue necesario seguir esta guía para poder hacer test unitario de funciones que 
 http://howtodoinjava.com/2013/07/22/how-to-generate-secure-password-hash-md5-sha-pbkdf2-bcrypt-examples/
 #### Comentarios
 Simple y útil guía para implementar el hasheo de contraseñas en Java.
-
+***
 
 > # Scrum
 
