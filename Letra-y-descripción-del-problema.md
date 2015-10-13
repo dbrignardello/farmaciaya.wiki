@@ -1,4 +1,4 @@
-_# Ingeniería de Software III - Proyecto_
+# Ingeniería de Software III - Proyecto
 _Un Grupo de Inversores en el ramo de venta de productos Farmacéuticos (por sus siglas G.I.F) los contratan a ustedes para el desarrollo de un sistema de pedidos on line en farmacias._
 
 _La idea general que nos presentó el presidente del grupo es "quiero un PedidosYa pero de farmacias en lugar de comidas, que pueda accederse tanto desde la web, como apps tanto para sistemas operativos Android e IOS" (sic)._
