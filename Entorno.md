@@ -5,6 +5,6 @@ Detalles técnicos del proyecto:
 * **Framework de desarrollo**: JavaServer Faces (JSF)
 * **Framework de test**: JUnit 4
 * **Base de datos**: MySQL 5.6 Community
-* **ORM**: Hibernate
-* **Servidor de aplicación**: Tomcat 7
+* **ORM**: JPA Hibernate
+* **Servidor de aplicación**: Apache Tomcat 7
 * **Servidor de e-mail**: 
