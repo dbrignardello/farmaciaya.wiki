@@ -97,3 +97,11 @@ Es la herramienta de integración continua presentada en el curso y la que utili
 "_Jenkins is an award-winning, cross-platform, continuous integration and continuous delivery application that increases your productivity. Use Jenkins to build and test your software projects continuously making it easier for developers to integrate changes to the project, and making it easier for users to obtain a fresh build. It also allows you to continuously deliver your software by providing powerful ways to define your build pipelines and integrating with a large number of testing and deployment technologies._"
 
 Más información en: https://wiki.jenkins-ci.org/display/JENKINS/Meet+Jenkins
+
+## Slack
+Utilizamos Slack para comunicarnos por un canal independiente a Trello, WhatsApp o e-mail. Esto resulta en mayor prolijidad y menos ruido.
+
+###### Sobre Slack
+"_Slack brings all your communication together in one place. It's real-time messaging, archiving and search for modern teams._"
+
+Más información en: https://slack.com/
