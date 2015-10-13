@@ -35,7 +35,7 @@ Más información en: https://eclipse.org
 ## JUnit
 Utilizamos JUnit 4 como framework de testing dada su facilidad de uso y popularidad.
 
-###### Sobre Eclipse
+###### Sobre JUnit
 "_JUnit is a simple framework to write repeatable tests. It is an instance of the xUnit architecture for unit testing frameworks._"
 
 Más información en: http://junit.org/
