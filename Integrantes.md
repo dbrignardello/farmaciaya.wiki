@@ -1,5 +1,3 @@
-Los integrantes de este proyecto son:
-
 > #### Diego Brignardello 
 Dirección de contacto:
 
