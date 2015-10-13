@@ -1,5 +1,3 @@
-Las herramientas utilizadas son:
-
 ## Github
 Utilizamos GitHub como la herramienta principal de repositorio de código. Es una cómoda interfaz web y de escritorio que nos permite realizar funciones de control de código fuente y elaborar esta wiki. 
 
@@ -40,3 +38,25 @@ Utilizamos JUnit 4 como framework de testing dada su facilidad de uso y populari
 
 Más información en: http://junit.org/
 
+## PrimeFaces
+De los frameworks JSF presentados en el curso, PrimeFaces fue el que nos convenció más de utilizar.
+
+###### Sobre PrimeFaces
+"_PrimeFaces is the ultimate UI Framework for Java EE. It's a component suite open source User Interface (UI) component library for JavaServer Faces (JSF) based applications, created by PrimeTek._"
+
+Más información en: http://primefaces.org/
+
+## Herramientas de análisis estático
+Integramos varias herramientas de análisis estático ya que sus resultados son complementables.
+
+### PMD (plugin)
+"_PMD is a source code analyzer. It finds common programming flaws like unused variables, empty catch blocks, unnecessary object creation, and so forth. It supports Java, JavaScript, XML, XSL._"
+Sitio: http://sourceforge.net/projects/pmd/
+
+### FindBugs (standalone)
+"_Static code analysis tool that analyses Java bytecode and detects a wide range of problems._"
+Sitio: http://findbugs.sourceforge.net/
+
+### Checkstyle (plugin)
+"_Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. It automates the process of checking Java code to spare humans of this boring (but important) task. This makes it ideal for projects that want to enforce a coding standard._"
+Sitio: http://checkstyle.sourceforge.net/
