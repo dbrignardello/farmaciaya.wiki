@@ -10,6 +10,9 @@ Los conceptos claves de Scrum son transparencia, inspección y adaptación.
 Para más información sobre Scrum visitar http://www.scrumguides.org/scrum-guide.html y https://www.scrum.org/.
 
 ## Roles
-Product owner: Pablo Garín, Gonzalo Pennino 
-Scrum master: Diego Brignardello
-Developers: Diego Brignardello, Marcos Martinez, Marcelo Ortelli, Lorena Pacheco
+### Product owner
+Pablo Garín, Gonzalo Pennino 
+### Scrum master
+Diego Brignardello
+### Developers
+Diego Brignardello, Marcos Martinez, Marcelo Ortelli, Lorena Pacheco
