@@ -54,6 +54,14 @@ Utilizamos JUnit 4 como framework de testing dada su facilidad de uso y populari
 
 Más información en: http://junit.org/
 
+## EclEmma
+Excelente herramienta para obtener datos de code coverage desde Eclipse y junto a JUnit.
+
+###### Sobre Eclemma
+"_EclEmma is a free Java code coverage tool for Eclipse, available under the Eclipse Public License._"
+
+Más información en: http://eclemma.org/
+
 ## Bootstrap
 Herramienta estándara para desarrollo de front-end responsivo.
 
