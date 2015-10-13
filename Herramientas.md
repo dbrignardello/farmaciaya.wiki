@@ -17,6 +17,8 @@ Más información en: https://git-scm.com/about
 ## Trello
 Trello es la herramienta web que utilizamos para organizar el proyecto: asignar tareas, hacer seguimiento de tareas, documentar impedimentos, subir adjuntos, entre otras cosas.
 
+Utilizamos la herramienta [Scrum for Trello](https://chrome.google.com/webstore/detail/scrum-for-trello/jdbcdblgjdpmfninkoogcfpnkjmndgje?hl=en) como extensión.
+
 ###### Sobre Trello
 "_Trello is the easy, free, flexible, and visual way to manage your projects and organize anything._"
 
