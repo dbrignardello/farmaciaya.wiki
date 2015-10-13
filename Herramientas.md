@@ -46,17 +46,28 @@ De los frameworks JSF presentados en el curso, PrimeFaces fue el que nos convenc
 
 Más información en: http://primefaces.org/
 
+## JPA
+Es la especificación para manejo de datos relacionales para Java con la que estamos más familiarizados. La implementación que utilizamos es Hibernate.
+
+###### Sobre JPA
+"_The Java Persistence API (JPA) is a Java application programming interface specification that describes the management of relational data in applications using Java Platform, Standard Edition and Java Platform, Enterprise Edition._"
+
+Más información en: http://www.oracle.com/technetwork/java/javaee/tech/persistence-jsp-140049.html
+
 ## Herramientas de análisis estático
 Integramos varias herramientas de análisis estático ya que sus resultados son complementables.
 
 ### PMD (plugin)
 "_PMD is a source code analyzer. It finds common programming flaws like unused variables, empty catch blocks, unnecessary object creation, and so forth. It supports Java, JavaScript, XML, XSL._"
+
 Sitio: http://sourceforge.net/projects/pmd/
 
 ### FindBugs (standalone)
 "_Static code analysis tool that analyses Java bytecode and detects a wide range of problems._"
+
 Sitio: http://findbugs.sourceforge.net/
 
 ### Checkstyle (plugin)
 "_Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. It automates the process of checking Java code to spare humans of this boring (but important) task. This makes it ideal for projects that want to enforce a coding standard._"
+
 Sitio: http://checkstyle.sourceforge.net/
