@@ -1,73 +1,73 @@
-> # git 
+> ## git 
 
-### _Learn Git Branching_
-#### Link
+##### _Learn Git Branching_
+###### Link
 http://pcottle.github.io/learnGitBranching/
-#### Comentarios
+###### Comentarios
 Excelente juego y tutorial para aprender visualmente sobre las funcionalidades generales de git, no únicamente branches.
 ***
-### _git - the simple guide_
-#### Link
+##### _git - the simple guide_
+###### Link
 http://rogerdudler.github.io/git-guide/
-#### Comentarios
+###### Comentarios
 Muy buen primer pantallazo introductorio de git. No profundiza.
 ***
 
-> # JSF
+> ## JSF
 
-### _Primeros pasos con PrimeFaces, Eclipse y Tomcat_
-#### Link
+##### _Primeros pasos con PrimeFaces, Eclipse y Tomcat_
+###### Link
 http://jmagm.blogspot.com.uy/2013/02/primeros-pasos-con-primefaces-eclipse-y.html
-#### Comentarios
+###### Comentarios
 []
 ***
-### _JSF-JPA-Primefaces Login Example_
-#### Link
+##### _JSF-JPA-Primefaces Login Example_
+###### Link
 https://www.youtube.com/watch?v=2xAJcA8adDE
-#### Comentarios
+###### Comentarios
 []
 ***
-### _PrimeFaces SHOWCASE: Dialog - Login Demo_
-#### Link
+##### _PrimeFaces SHOWCASE: Dialog - Login Demo_
+###### Link
 http://www.primefaces.org/showcase/ui/overlay/dialog/loginDemo.xhtml
-#### Comentarios
+###### Comentarios
 []
 ***
-### _PrimeFaces + JSF Email validator example_
-#### Link
+##### _PrimeFaces + JSF Email validator example_
+###### Link
 http://www.mkyong.com/jsf2/primefaces/primefaces-jsf-email-validator-example/
-#### Comentarios
+###### Comentarios
 []
 ***
 
-> # JUnit
+> ## JUnit
 
-### _Mockito - unit testing FacesContext using PowerMock, JUnit and Maven_
-#### Link
+##### _Mockito - unit testing FacesContext using PowerMock, JUnit and Maven_
+###### Link
 http://www.source4code.info/2014/11/mockito-unit-testing-facescontext-powermock-junit.html
-#### Comentarios
+###### Comentarios
 Fue necesario seguir esta guía para poder hacer test unitario de funciones que utilicen componentes del ciclo de vida de JSF.
 ***
 
-> # Java
+> ## Java
 
-### _How to generate secure password hash_
-#### Link
+##### _How to generate secure password hash_
+###### Link
 http://howtodoinjava.com/2013/07/22/how-to-generate-secure-password-hash-md5-sha-pbkdf2-bcrypt-examples/
-#### Comentarios
+###### Comentarios
 Simple y útil guía para implementar el hasheo de contraseñas en Java.
 ***
 
-> # Scrum
+> ## Scrum
 
-### _Agile Product Ownership in a Nutshell_
-#### Link
+##### _Agile Product Ownership in a Nutshell_
+###### Link
 https://www.youtube.com/watch?v=502ILHjX9EE
-#### Comentarios
+###### Comentarios
 Impecable introducción a los conceptos básicos de Scrum.
 ***
-### _Five Tips for Using Trello for Scrum_
-#### Link
+##### _Five Tips for Using Trello for Scrum_
+###### Link
 https://civicactions.com/blog/2012/oct/10/five_tips_for_using_trello_for_scrum
-#### Comentarios
+###### Comentarios
 Buenas recomendaciones para tener en mente a la hora de utilizar Scrum y Trello.
