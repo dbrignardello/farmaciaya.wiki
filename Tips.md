@@ -43,4 +43,4 @@ Para instalar las herramientas utilizadas como plugins de Eclipse, seguir estos 
 * [EclEmma](http://eclemma.org/installation.html)
 
 ## PowerMock + EclEmma
-La utilización de la librería de PowerMock ocasiona un resultado (erróneo) de 0% de code coverage en las clases donde se aplique. Un [http://www.notonlyanecmplace.com/make-eclemma-test-coverage-work-with-powermock/](post) en un blog reciente indica como solucionar esto.
+La utilización de la librería de PowerMock ocasiona un resultado (erróneo) de 0% de code coverage en las clases donde se aplique. Un [post](http://www.notonlyanecmplace.com/make-eclemma-test-coverage-work-with-powermock/) en un blog reciente indica como solucionar esto.
