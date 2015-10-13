@@ -17,19 +17,19 @@ Muy buen primer pantallazo introductorio de git. No profundiza.
 #### Link
 https://www.youtube.com/watch?v=2xAJcA8adDE
 #### Comentarios
--
+[]
 ***
 ### _PrimeFaces SHOWCASE: Dialog - Login Demo_
 #### Link
 http://www.primefaces.org/showcase/ui/overlay/dialog/loginDemo.xhtml
 #### Comentarios
--
+[]
 ***
 ### _PrimeFaces + JSF Email validator example_
 #### Link
 http://www.mkyong.com/jsf2/primefaces/primefaces-jsf-email-validator-example/
 #### Comentarios
--
+[]
 ***
 
 # Scrum
