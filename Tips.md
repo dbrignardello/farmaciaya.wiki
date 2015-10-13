@@ -8,7 +8,7 @@ Al importar el proyecto puede no cargar correctamente y no reconocer el módulo 
 
 ## Tabla de usuario
 Para rápidamente crear y poblar la tabla usuario utilizar la siguiente sentencia SQL:
-``CREATE TABLE 'usuario' (
+`CREATE TABLE 'usuario' (
   'idusuario' int(11) NOT NULL,
   'celular' varchar(255) DEFAULT NULL,
   'direccion' varchar(255) DEFAULT NULL,
