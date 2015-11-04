@@ -11,7 +11,7 @@
 | Unread public/protected field: UsuarioBeanTest.rule | Inválido | Esta declaración es necesaria para el testing unitario complejo con PowerMock. |
 
 # PMD
-
+Blocker y Critical violations resueltas.
 
 # Bugs abiertos
-En general, en el proyecto hay un mal manejo de los catch de Excepciones. Esto es un bug importante ya que puede enmascarar errores en el código y su corrección está pendiente.
+En general, en el proyecto hay un mal manejo de los bloques catch de Excepciones. Esto es un bug importante ya que puede enmascarar errores en el código.
