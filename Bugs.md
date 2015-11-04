@@ -1,10 +1,10 @@
 ## Análisis estático
 
 # FindBugs
-| Bug       | Estado           | Justificación  |
+| Bug | Estado | Justificación |
 | ------------- |-------------| -----|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
+| Field only ever set to null: MailUtilities.bcc     | Ignorable | La clase de utilidades de e-mail es una clase importada como componente autocontenido. Además, la nulidad del campo es considerada en el código. |
+| Field only ever set to null: MailUtilities.bcc     | Ignorable | La clase de utilidades de e-mail es una clase importada como componente autocontenido. Además, la nulidad del campo es considerada en el código. |
 | zebra stripes | are neat      |    $1 |
 
 # PMD
