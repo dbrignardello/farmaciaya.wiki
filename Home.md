@@ -13,5 +13,5 @@
 ### 9. [[Entorno]]
 ### 10. [[Guías]]
 ### 11. [[Tips]]
-### 12. [[Bugs (en construcción)]]
+### 12. [[Bugs]]
 ### 13. [[Presentaciones]]
