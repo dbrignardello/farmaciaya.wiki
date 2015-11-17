@@ -7,4 +7,4 @@ Detalles técnicos del proyecto:
 * **Base de datos**: MySQL 5.6 Community
 * **ORM**: JPA Hibernate
 * **Servidor de aplicación**: Apache Tomcat 7
-* **Dominio de e-mail**: gmail.com
+* **Dominio de e-mail**: Gmail
