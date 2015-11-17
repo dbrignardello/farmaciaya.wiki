@@ -19,25 +19,25 @@ Muy buen primer pantallazo introductorio de git. No profundiza.
 ###### Link
 http://jmagm.blogspot.com.uy/2013/02/primeros-pasos-con-primefaces-eclipse-y.html
 ###### Comentarios
-[]
+-
 ***
 #### _JSF-JPA-Primefaces Login Example_
 ###### Link
 https://www.youtube.com/watch?v=2xAJcA8adDE
 ###### Comentarios
-[]
+-
 ***
 #### _PrimeFaces SHOWCASE: Dialog - Login Demo_
 ###### Link
 http://www.primefaces.org/showcase/ui/overlay/dialog/loginDemo.xhtml
 ###### Comentarios
-[]
+-
 ***
 #### _PrimeFaces + JSF Email validator example_
 ###### Link
 http://www.mkyong.com/jsf2/primefaces/primefaces-jsf-email-validator-example/
 ###### Comentarios
-[]
+-
 ***
 
 > ## JUnit
@@ -61,13 +61,13 @@ Simple y útil guía para implementar el hasheo de contraseñas en Java.
 ###### Link
 https://www.youtube.com/watch?v=FxwO_lFzVLw
 ###### Comentarios
-[]
+-
 ***
 #### _Enviando correos electrónicos desde Java_
 ###### Link
 http://www.mundosica.com/blog/2015/enviando-correos-electronicos-desde-java-haciendo-clase-gmail-con-conexion-smpt-con-ssl/
 ###### Comentarios
-[]
+-
 ***
 
 > ## Scrum
